@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e471-gmc-browser-verify-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e471-gmc-browser-verify-2026-11-29/",
+   "decision_id": "fd_080ff9eadae440d69cff5dc7",
+   "ip_flagged": 0,
+   "merkle_root": "c982ca6f70c059b1a4fc6c3da0e88c2d5c417603c1813f543256741b0b3fc7c2",
+   "seal_label": "OMEGA-000000826",
+   "seal_number": 826,
+   "sealed_at": "2026-11-28T21:41:16Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_gmc_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}
